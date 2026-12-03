@@ -75,3 +75,7 @@ If you run into any bugs or issues, feel free to open an Issue here or contact m
 إذا واجهتك أي مشكلة أو لاحظت أي خطأ، تواصل معي عبر تليجرام ليتم إصلاحه في التحديث القادم:
 * **تطوير:** Mahdi Adel (MAHDI)
 * **تليجرام للدعم:** [@Mahdi196150](https://t.me)
+
+---
+## Disclaimer
+This plugin is created for educational and personal use only. It does **not** host, upload, store, or distribute any movies, series, or copyrighted media files on its own servers. The plugin merely acts as a search and indexing tool for links and content that are already publicly available on the internet. All rights belong to their respective owners.
