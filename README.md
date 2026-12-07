@@ -1,3 +1,9 @@
+
+---
+
+## ⚖️ Legal Disclaimer / إخلاء المسؤولية
+* **English:** *Stream by Mahdi* is an open-source media interface plugin developed solely for educational and technical research purposes on Movian. This plugin **does not host, upload, store, or distribute** any video files, movies, or copyrighted media on its servers or on GitHub. All streams are indexed and fetched dynamically from publicly available third-party web sources over the internet. The developer assumes no responsibility for the content, availability, or legality of external third-party streams. Users are responsible for complying with their local laws.
+* **العربية:** إضافة *Stream by Mahdi* هي أداة برمجية مفتوحة المصدر مطوّرة لأغراض تعليمية وتقنية لبرنامج Movian فقط. هذه الإضافة **لا تستضيف أو ترفع أو تخزن** أي ملفات فيديو أو محتوى محمي بحقوق الملكية على خوادمها أو على GitHub، وإنما تعمل كواجهة تقنية لربط الروابط المتاحة للعامة على الإنترنت. المطور غير مسؤول عن محتوى أو توفر المصادر الخارجية، ويقع على عاتق المستخدم الالتزام بالقوانين المحلية في بلده.
 # 🎬 Stream by Mahdi v4.0.0 — Multi-Platform Movian Media Plugin (PS3 / PS4 / Windows)
 
 <p align="center">
