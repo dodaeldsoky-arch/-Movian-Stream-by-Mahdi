@@ -1,0 +1,5 @@
+{
+  "version": "1.0.0",
+  "plugin_id": "tc_standalone",
+  "notes": "Standalone TopCinema build prepared for cloud update check"
+}
